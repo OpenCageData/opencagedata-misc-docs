@@ -1,6 +1,6 @@
 # OpenCage Geocoding API address coverage
 
-Report generated: 14 Oct. 2026 18:08:51 UTC
+Report generated: 08 Dec. 2026 07:08:49 UTC
 
 ## Overview
 
@@ -81,9 +81,8 @@ This report shows the approximate level of address coverage available in the [Op
 | GA 🇬🇦 | Gabon | coarse |
 | GB 🇬🇧 | United Kingdom | great |
 | GD 🇬🇩 | Grenada | coarse |
-| GE 🇬🇪 | Georgia | good |
+| GE 🇬🇪 | Georgia | great |
 | GH 🇬🇭 | Ghana | coarse |
-| GL 🇬🇱 | Greenland | great |
 | GM 🇬🇲 | The Gambia | coarse |
 | GN 🇬🇳 | Guinea | coarse |
 | GQ 🇬🇶 | Equatorial Guinea | coarse |
@@ -167,7 +166,7 @@ This report shows the approximate level of address coverage available in the [Op
 | PW 🇵🇼 | Palau | good |
 | PY 🇵🇾 | Paraguay | coarse |
 | QA 🇶🇦 | Qatar | coarse |
-| RO 🇷🇴 | Romania | good |
+| RO 🇷🇴 | Romania | great |
 | RS 🇷🇸 | Serbia | great |
 | RU 🇷🇺 | Russia | great |
 | RW 🇷🇼 | Rwanda | coarse |
